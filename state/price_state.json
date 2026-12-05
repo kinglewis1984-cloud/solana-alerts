@@ -1,12 +1,12 @@
 {
   "solana": {
-    "price": 57.48
+    "price": 55.12
   },
   "bitcoin": {
-    "price": 45316
+    "price": 42935
   },
   "ethereum": {
-    "price": 1411.79
+    "price": 1301.12
   },
   "pudgy-penguins": {
     "price": 0.00495665
